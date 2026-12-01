@@ -1,0 +1,32 @@
+# 构建中间物与产物（大体积，不入库）
+build/
+dist/
+*.exe
+*.pyc
+*.pyo
+PYZ-00.pyz
+*.pkg
+
+# Python 缓存
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器与系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 临时与敏感数据
+*.tmp
+*.log
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token*

@@ -1,0 +1,8 @@
+# 统一 LF，保证 SHA256SUMS.txt 在检出后仍可校验
+* text=auto eol=lf
+
+# 二进制文件按原样处理
+*.exe binary
+*.pkg binary
+*.pyz binary
+*.zip binary
